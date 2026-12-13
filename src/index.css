@@ -1,0 +1,187 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #181825;
+  color: #cdd6f4;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  background-color: #11111b;
+  border-bottom: 1px solid #313244;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #89b4fa;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.controls input {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #45475a;
+  background: #1e1e2e;
+  color: #cdd6f4;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-save {
+  background-color: #a6e3a1;
+  color: #11111b;
+}
+
+.btn-clear {
+  background-color: #f38ba8;
+  color: #11111b;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  padding: 16px;
+  flex: 1;
+}
+
+.editors {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.editor-box,
+.preview-box {
+  display: flex;
+  flex-direction: column;
+  background: #1e1e2e;
+  border: 1px solid #313244;
+  border-radius: 8px;
+  overflow: hidden;
+  flex: 1;
+}
+
+.editor-box label,
+.preview-box label {
+  background: #11111b;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #a6adc8;
+}
+
+textarea {
+  flex: 1;
+  min-height: 130px;
+  padding: 12px;
+  background: #1e1e2e;
+  color: #f5e0dc;
+  border: none;
+  resize: vertical;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.9rem;
+}
+
+.output-and-vault {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.preview-box iframe {
+  flex: 1;
+  min-height: 260px;
+  background: #ffffff;
+}
+
+.vault-box {
+  background: #1e1e2e;
+  border: 1px solid #313244;
+  border-radius: 8px;
+  padding: 14px;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.vault-box h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #89b4fa;
+}
+
+.archive-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.archive-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #181825;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.archive-item small {
+  display: block;
+  color: #a6adc8;
+  font-size: 0.75rem;
+}
+
+.archive-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.archive-actions button {
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  background: #89b4fa;
+  color: #11111b;
+}
+
+.archive-actions .btn-del {
+  background: #45475a;
+  color: #cdd6f4;
+}
+
+/* Mobile & Tablet Adaptation */
+@media (max-width: 850px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
