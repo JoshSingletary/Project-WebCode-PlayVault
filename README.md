@@ -15,8 +15,12 @@ A responsive process web application built with semantic HTML5 and modern CSS an
 1. Install Visual Studio Code
 2. Open Visual Studio Code
 3. Extract the ZIP, then open its folder.
-4. open terminal, enter the following
-
+4. open terminal, enter the following codes.
+   npm install
+   npm install -D vite-plugin-pwa
+   npm run build
+   npm run preview
+5. copy and paste the link given to you.
 ## Deployment Steps (GitHub Pages)
 1. Push your latest code to the `main` branch on GitHub.
 2. Open your repository on GitHub and navigate to **Settings > Pages**.
